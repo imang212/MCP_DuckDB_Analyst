@@ -1,0 +1,1 @@
+# MCP DuckDB Analyst
