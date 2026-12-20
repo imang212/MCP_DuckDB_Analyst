@@ -233,11 +233,5 @@ SQLSecurityError: Only read-only queries (SELECT / WITH) are allowed, got: DELET
 
 The query is rejected in `security.py` before reaching DuckDB.
 
-## Roadmap
-- [ ] Add optional **PostgreSQL** backend (`DATABASE_URL` via `psycopg` with `default_transaction_read_only=on`) and `docker-compose.yml`.
-- [ ] Add end-to-end **FastMCP integration tests** (`tests/test_server.py`) covering Resources, Tools, and Prompts.
-- [ ] Replace regex keyword filtering with AST validation via `sqlglot`.
-- [ ] Add **Streamable HTTP** transport option with authentication and audit logging.
-
 ## License
 This project is licensed under the MIT License—add a `LICENSE` file in the repository root if you plan to publish it publicly.
