@@ -1,2 +1,10 @@
 {
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "duckdb-analyst": {
+      "type": "local",
+      "enabled": true,
+      "command": ["uv", "run", "python", "-m", "mcp_duckdb_analyst.server"]
+    }
+  }
 }

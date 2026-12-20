@@ -1,16 +1,58 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
 # DuckDB data / generated database
 data/*
 !data/.gitkeep
 *.duckdb
 *.duckdb.wal
-
 # Python
 __pycache__/
 *.py[cod]
 .venv/
 venv/
 .pytest_cache/
-*.egg-info/
 build/
 dist/
+wheels/
+*.egg-info/
+*.egg
+.installed.cfg
+MANIFEST
+.venv/
+venv/
+env/
+ENV/
+# Test, coverage, typing & lint caches
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+*uv.lock
+# DuckDB database, WAL & temporary spill files
+*.duckdb
+*.duckdb.wal
+*.duckdb.tmp
+data/
+# Environment variables & local secrets
 .env
+.env.*
+!.env.example
+# Local agent / tool state (opencode.json stays tracked)
+.opencode/
+*.log
+# Editors & OS metadata
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
